@@ -1,0 +1,4 @@
+Example reference,Store orders,Store net sales GBP,GA4 purchase events,GA4 purchase value GBP,Meta credited GBP,Email credited GBP,Finding,Source
+A,1,80,1,80,80,80,Two channels claim one order. Check attribution windows.,https://dvnt.ai/insights/why-ga4-and-ad-platforms-disagree/#order-check
+B,1,80,2,160,,,Two purchase events. Check event sources and transaction IDs.,https://dvnt.ai/insights/why-ga4-and-ad-platforms-disagree/#order-check
+C,1,80,0,0,,,Missing event. Check consent and checkout flow before inferring a tracking fault.,https://dvnt.ai/insights/why-ga4-and-ad-platforms-disagree/#order-check
